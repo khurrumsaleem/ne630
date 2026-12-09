@@ -157,7 +157,7 @@ available for that lesson.
      - —
      - `YouTube video <https://www.youtube.com/watch?v=akfZqLH-l20>`__
    * - **Lesson 40** — Preview of Neutron Transport Theory
-     - —
+     - `SGR design check (PDF, Dec. 9) <_static/notebooks/sgr/sgr_design_check.pdf>`__
      - `YouTube video <https://www.youtube.com/watch?v=jVAzwndCmps>`__
    * - **Lesson 41** — Review
      - —
